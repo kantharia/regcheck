@@ -665,10 +665,217 @@
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64048",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64047",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64046",
-    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24125"
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24125",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13770&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13768&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13767&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13766&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13765&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13764&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64096",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64093",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64092",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64091",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64090",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64089",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64088",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087",
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24128",
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24127",
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24126"
   ],
-  "last_run": "2026-11-27T09:56:00.818Z",
+  "last_run": "2026-12-01T17:48:51.112Z",
   "items": [
+    {
+      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64096",
+      "pubDate": "Tue, 01 Dec 2026 19:35:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095",
+      "pubDate": "Tue, 01 Dec 2026 17:30:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Sources of Variation in India’s Foreign Exchange Reserves  during April-September 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094",
+      "pubDate": "Tue, 01 Dec 2026 17:30:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Sources of Variation in India’s Foreign Exchange Reserves  during April-September 2026",
+      "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24128",
+      "pubDate": "Tue, 01 Dec 2026 17:30:00",
+      "tag": "RBI",
+      "source": "RBI Publications",
+      "type": "rss"
+    },
+    {
+      "title": "Processing of Applications Received Under the Citizen’s Charter Status as on November 30, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64093",
+      "pubDate": "Tue, 01 Dec 2026 17:25:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "State Government Securities - Full Auction Result",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64092",
+      "pubDate": "Tue, 01 Dec 2026 16:40:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Result of Yield/Price Based Auction of State Government Securities",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64091",
+      "pubDate": "Tue, 01 Dec 2026 14:45:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "RBI – Digital Payments Index for March 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64090",
+      "pubDate": "Tue, 01 Dec 2026 14:40:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 01, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64089",
+      "pubDate": "Tue, 01 Dec 2026 10:25:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Money Market Operations as on November 30, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64088",
+      "pubDate": "Tue, 01 Dec 2026 09:00:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Change of Name of Andhra Pradesh Regional Office to Amaravati Regional Office",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087",
+      "pubDate": "Tue, 01 Dec 2026 09:00:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
+      "pubDate": "Mon, 30 Nov 2026 17:55:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0",
+      "pubDate": "Mon, 30 Nov 2026 17:55:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025)",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13770&Mode=0",
+      "pubDate": "Mon, 30 Nov 2026 17:20:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
+      "pubDate": "Mon, 30 Nov 2026 17:05:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Handbook of Statistics on Indian States 2025-26",
+      "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24126",
+      "pubDate": "Mon, 30 Nov 2026 17:00:00",
+      "tag": "RBI",
+      "source": "RBI Publications",
+      "type": "rss"
+    },
+    {
+      "title": "Payment Systems Report, June 2026",
+      "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24127",
+      "pubDate": "Mon, 30 Nov 2026 11:55:00",
+      "tag": "RBI",
+      "source": "RBI Publications",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13768&Mode=0",
+      "pubDate": "Fri, 27 Nov 2026 20:45:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13767&Mode=0",
+      "pubDate": "Fri, 27 Nov 2026 20:45:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13766&Mode=0",
+      "pubDate": "Fri, 27 Nov 2026 20:45:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13765&Mode=0",
+      "pubDate": "Fri, 27 Nov 2026 20:45:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Small Finance Banks - Know Your Customer) Second Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13764&Mode=0",
+      "pubDate": "Fri, 27 Nov 2026 20:45:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
+      "pubDate": "Fri, 27 Nov 2026 20:45:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
     {
       "title": "Government Stock - Auction Results: Cut-off",
       "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64055",

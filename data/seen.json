@@ -688,10 +688,209 @@
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64087",
     "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24128",
     "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24127",
-    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24126"
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24126",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64126",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64125",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64122",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64121",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64120",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64119",
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24134",
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24133",
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24132",
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24131",
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24129",
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24130"
   ],
-  "last_run": "2026-12-01T17:48:51.112Z",
+  "last_run": "2026-12-04T13:34:55.185Z",
   "items": [
+    {
+      "title": "Rate of interest on Government of India Floating Rate Bond 2031",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128",
+      "pubDate": "Fri, 04 Dec 2026 17:55:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series VIII due on December 07, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127",
+      "pubDate": "Fri, 04 Dec 2026 17:50:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Nirmal Urban Cooperative Bank Ltd., Nagpur",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64126",
+      "pubDate": "Fri, 04 Dec 2026 17:45:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+      "pubDate": "Fri, 04 Dec 2026 17:40:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+      "pubDate": "Fri, 04 Dec 2026 17:40:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64125",
+      "pubDate": "Fri, 04 Dec 2026 17:30:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124",
+      "pubDate": "Fri, 04 Dec 2026 17:00:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "RBI releases the results of Forward Looking Surveys",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64123",
+      "pubDate": "Fri, 04 Dec 2026 17:00:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Rural Consumer Confidence Survey",
+      "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24134",
+      "pubDate": "Fri, 04 Dec 2026 17:00:00",
+      "tag": "RBI",
+      "source": "RBI Publications",
+      "type": "rss"
+    },
+    {
+      "title": "Households’ Inflation Expectations Survey",
+      "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24133",
+      "pubDate": "Fri, 04 Dec 2026 17:00:00",
+      "tag": "RBI",
+      "source": "RBI Publications",
+      "type": "rss"
+    },
+    {
+      "title": "Urban Consumer Confidence Survey",
+      "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24132",
+      "pubDate": "Fri, 04 Dec 2026 17:00:00",
+      "tag": "RBI",
+      "source": "RBI Publications",
+      "type": "rss"
+    },
+    {
+      "title": "Survey of Professional Forecasters on Macroeconomic Indicators – Results of the 103rd Round",
+      "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24131",
+      "pubDate": "Fri, 04 Dec 2026 17:00:00",
+      "tag": "RBI",
+      "source": "RBI Publications",
+      "type": "rss"
+    },
+    {
+      "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+      "pubDate": "Fri, 04 Dec 2026 15:55:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Government Stock - Full Auction Results",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64122",
+      "pubDate": "Fri, 04 Dec 2026 15:40:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Government Stock - Auction Results: Cut-off",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64121",
+      "pubDate": "Fri, 04 Dec 2026 14:55:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Result of the 3-day Variable Rate Repo (VRR) auction held on December 04, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64120",
+      "pubDate": "Fri, 04 Dec 2026 13:00:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Result of Underwriting Auction conducted on December 04, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64119",
+      "pubDate": "Fri, 04 Dec 2026 11:40:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Standing Liquidity Facility for Primary Dealers",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+      "pubDate": "Fri, 04 Dec 2026 11:20:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Liquidity Adjustment Facility- Change in rates",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
+      "pubDate": "Fri, 04 Dec 2026 11:05:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+      "pubDate": "Thu, 03 Dec 2026 18:35:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+      "pubDate": "Thu, 03 Dec 2026 18:35:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Annual Report of Ombudsman Scheme, 2025-26",
+      "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24129",
+      "pubDate": "Wed, 02 Dec 2026 17:05:00",
+      "tag": "RBI",
+      "source": "RBI Publications",
+      "type": "rss"
+    },
     {
       "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
       "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64096",
@@ -794,6 +993,14 @@
       "pubDate": "Mon, 30 Nov 2026 17:55:00",
       "tag": "RBI",
       "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Monetary and Credit Information Review",
+      "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24130",
+      "pubDate": "Mon, 30 Nov 2026 17:25:00",
+      "tag": "RBI",
+      "source": "RBI Publications",
       "type": "rss"
     },
     {

@@ -711,10 +711,113 @@
     "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24132",
     "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24131",
     "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24129",
-    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24130"
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24130",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64151",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64149",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64148",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64147",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64144",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64143",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64142",
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24315",
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24314",
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24313",
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24312"
   ],
-  "last_run": "2026-12-04T13:34:55.185Z",
+  "last_run": "2026-12-08T12:05:46.380Z",
   "items": [
+    {
+      "title": "State Government Securities - Full Auction Result",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64151",
+      "pubDate": "Tue, 08 Dec 2026 16:30:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150",
+      "pubDate": "Tue, 08 Dec 2026 16:05:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Mogaveera Co-operative Bank Ltd., Bombay – Extension of Period",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64149",
+      "pubDate": "Tue, 08 Dec 2026 15:25:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Result of Yield/Price Based Auction of State Government Securities",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64148",
+      "pubDate": "Tue, 08 Dec 2026 14:55:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 08, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64147",
+      "pubDate": "Tue, 08 Dec 2026 10:30:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+      "pubDate": "Tue, 08 Dec 2026 09:15:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Money Market Operations as on December 07, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146",
+      "pubDate": "Tue, 08 Dec 2026 09:00:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145",
+      "pubDate": "Mon, 07 Dec 2026 19:05:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series III due on December 08, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64144",
+      "pubDate": "Mon, 07 Dec 2026 17:40:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "RBI imposes monetary penalty on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64142",
+      "pubDate": "Mon, 07 Dec 2026 17:35:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India imposes monetary penalty on Himachal Pradesh Grameen Bank, Mandi",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64143",
+      "pubDate": "Mon, 07 Dec 2026 17:25:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
     {
       "title": "Rate of interest on Government of India Floating Rate Bond 2031",
       "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64128",
@@ -1022,6 +1125,38 @@
     {
       "title": "Handbook of Statistics on Indian States 2025-26",
       "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24126",
+      "pubDate": "Mon, 30 Nov 2026 17:00:00",
+      "tag": "RBI",
+      "source": "RBI Publications",
+      "type": "rss"
+    },
+    {
+      "title": "Notes on Tables",
+      "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24315",
+      "pubDate": "Mon, 30 Nov 2026 17:00:00",
+      "tag": "RBI",
+      "source": "RBI Publications",
+      "type": "rss"
+    },
+    {
+      "title": "Table 178: Numbers of Foreign Tourist Visits",
+      "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24314",
+      "pubDate": "Mon, 30 Nov 2026 17:00:00",
+      "tag": "RBI",
+      "source": "RBI Publications",
+      "type": "rss"
+    },
+    {
+      "title": "Table 177: State-wise Exports",
+      "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24313",
+      "pubDate": "Mon, 30 Nov 2026 17:00:00",
+      "tag": "RBI",
+      "source": "RBI Publications",
+      "type": "rss"
+    },
+    {
+      "title": "Table 176: State-wise Gender-wise Enrolments under Atal Pension Yojana (APY)",
+      "link": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24312",
       "pubDate": "Mon, 30 Nov 2026 17:00:00",
       "tag": "RBI",
       "source": "RBI Publications",

@@ -726,10 +726,145 @@
     "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24315",
     "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24314",
     "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24313",
-    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24312"
+    "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24312",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180"
   ],
-  "last_run": "2026-12-08T12:05:46.380Z",
+  "last_run": "2026-12-11T16:52:20.248Z",
   "items": [
+    {
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
+      "pubDate": "Fri, 11 Dec 2026 19:10:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Auction of State Government Securities",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
+      "pubDate": "Fri, 11 Dec 2026 18:40:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+      "pubDate": "Fri, 11 Dec 2026 17:55:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "RBI cancels Certificate of Registration of 36 NBFCs",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
+      "pubDate": "Fri, 11 Dec 2026 17:40:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "27 NBFCs surrender their Certificate of Registration to the RBI",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
+      "pubDate": "Fri, 11 Dec 2026 17:40:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India imposes monetary penalty on Globe Fincap Limited",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
+      "pubDate": "Fri, 11 Dec 2026 17:35:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
+      "pubDate": "Fri, 11 Dec 2026 17:35:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
+      "pubDate": "Fri, 11 Dec 2026 17:35:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
+      "pubDate": "Fri, 11 Dec 2026 17:30:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180",
+      "pubDate": "Fri, 11 Dec 2026 17:00:00",
+      "tag": "RBI",
+      "source": "RBI Press Releases",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+      "pubDate": "Thu, 10 Dec 2026 18:00:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+      "pubDate": "Thu, 10 Dec 2026 18:00:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+      "pubDate": "Thu, 10 Dec 2026 18:00:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+      "pubDate": "Thu, 10 Dec 2026 15:40:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
+    {
+      "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
+      "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
+      "pubDate": "Thu, 10 Dec 2026 11:25:00",
+      "tag": "RBI",
+      "source": "RBI Notifications",
+      "type": "rss"
+    },
     {
       "title": "State Government Securities - Full Auction Result",
       "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64151",
